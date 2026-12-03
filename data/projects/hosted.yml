@@ -499,7 +499,7 @@
 - name: Linux Fund
   services:
     - vm
-- name: Linux Kernel (BPF memory model development)
+a KiCad starter checklist, a pin-by-pin review of the table for the layout, or the power-path schematic.- name: Linux Kernel (BPF memory model development)
   services:
     - powerpc
 - name: Linux Kernel (compile and boot testing)
@@ -621,6 +621,9 @@
 - name: Mycroft Project
   services:
     - webapp
+- name: MyIP
+  services:
+    - vm
 - name: MythTV
   services:
     - vm
