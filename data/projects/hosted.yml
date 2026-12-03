@@ -499,7 +499,7 @@
 - name: Linux Fund
   services:
     - vm
-a KiCad starter checklist, a pin-by-pin review of the table for the layout, or the power-path schematic.- name: Linux Kernel (BPF memory model development)
+- name: Linux Kernel (BPF memory model development)
   services:
     - powerpc
 - name: Linux Kernel (compile and boot testing)
