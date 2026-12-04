@@ -167,6 +167,9 @@
 - name: Debian RISCV
   services:
     - ci-cd
+- name: decimal128-go
+  services:
+    - powerpc
 - name: Deeplearning4j
   services:
     - powerpc
