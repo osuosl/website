@@ -118,6 +118,10 @@
     concise and easily verifiable patches for any version of your software, eg. for customers that have high security
     requirements and need to audit every release they make.
   category: foss
+- name: decimal128-go
+  description: >-
+    decimal128-go proposes to add decimal128 functionality as a core decimal numeric type in the go programming
+    language. The project performs testing on POWER hardware.
 - name: Deeplearning4j
   description: >-
     Makes deep learning simple and accessible to enterprises. The project uses POWER VMs at OSL for compile builds,
