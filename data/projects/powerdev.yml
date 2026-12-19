@@ -122,6 +122,7 @@
   description: >-
     decimal128-go proposes to add decimal128 functionality as a core decimal numeric type in the go programming
     language. The project performs testing on POWER hardware.
+  category: foss
 - name: Deeplearning4j
   description: >-
     Makes deep learning simple and accessible to enterprises. The project uses POWER VMs at OSL for compile builds,
