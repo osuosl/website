@@ -624,6 +624,9 @@
 - name: Mycroft Project
   services:
     - webapp
+- name: MyIP
+  services:
+    - vm
 - name: MythTV
   services:
     - vm
