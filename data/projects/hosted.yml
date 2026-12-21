@@ -408,6 +408,9 @@
 - name: INRIA
   services:
     - powerpc
+- name: IPFire
+  services:
+    - aarch64
 - name: Istio
   services:
     - powerpc
