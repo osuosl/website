@@ -120,8 +120,8 @@
   category: foss
 - name: decimal128-go
   description: >-
-    decimal128-go proposes to add decimal128 functionality as a core decimal numeric type in the go programming
-    language. The project performs testing on POWER hardware.
+    decimal128-go is a pure Go library for IEEE 754 decimal128 arithmetic. It supports the proposal to add decimal types
+    to Go. The project uses a POWER VM at OSL to test and benchmark the hardware decimal floating point instructions.
   category: foss
 - name: Deeplearning4j
   description: >-
