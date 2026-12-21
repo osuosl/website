@@ -25,8 +25,8 @@
   description: Mobile operating system based on Debian for phones.
 - name: bpftime
   description: >-
-    A high-performance userspace eBPF runtime and extension framework for production extension, observability and
-    GPU-aware instrumentation.
+    bpftime is a userspace eBPF runtime that runs eBPF programs in user space for observability, networking and GPU
+    instrumentation. The project builds and tests its ARM-specific JIT and hooking code on an OSL aarch64 VM.
 - name: Chimera Linux
   description: >-
     Chimera is a general-purpose Linux system based on FreeBSD core userland utilities, the LLVM toolchain, musl libc
