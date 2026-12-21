@@ -15,17 +15,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # The deploy node (web2) tracks the latest Hugo and Dart Sass releases,
-      # so CI builds with the latest of both to surface breakage before
-      # deploys do. Hugo 0.170 dropped LibSass and the extended build, and
-      # compiles assets/scss only through an external Dart Sass binary.
+      # The deploy node (web2) tracks the latest Hugo release, so CI builds
+      # with the latest to surface breakage before deploys do. Hugo 0.170
+      # dropped LibSass and the extended build, and compiles assets/scss only
+      # through an external Dart Sass binary (installed below).
       - name: Install Hugo (latest)
         uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: latest
 
-      - name: Install Dart Sass (latest)
-        run: sudo snap install dart-sass
+      # Dart Sass 2.0 removed the global colour functions (red(), green(), blue() and
+      # friends) that the vendored Bootstrap 5.3 SCSS still calls, so the
+      # snap's latest release fails the build with:
+      #   Undefined operation "red(#c4340a) > 0"
+      # Pin the 1.x release web2 runs until the SCSS is ported to Sass modules.
+      - name: Install Dart Sass (1.108.2)
+        env:
+          DART_SASS_VERSION: 1.108.2
+        run: |
+          curl -fsSL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" \
+            | tar -xz -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
 
       - uses: actions/setup-node@v4
         with:
