@@ -17,10 +17,11 @@ accelerate the growth of high-impact open source software projects and promote a
 and increased productivity around the world. The lab partners with industry leaders and policy makers to bring open
 source technologies to new sectors, including education, health and government.
 
-Under the school of EECS, the OSL and the Oregon State Business Solutions Group have joined together to create the
-Center for Applied Systems and Software (CASS). CASS provides clients with services for every stage of a project:
-designing, developing, testing and hosting. This partnership allows each group to maintain its unique brand while
-combining their expertise and giving them the ability and resources to take on bigger and better projects.
+Under the school of EECS, the OSL and the Software Development Group have joined together to create the
+[Center for Applied Systems and Software (CASS)](https://cass.oregonstate.edu). CASS provides clients with services for
+every stage of a project: designing, developing, testing and hosting. This partnership allows each group to maintain its
+unique brand while combining their expertise and giving them the ability and resources to take on bigger and better
+projects.
 
 To learn more about obtaining services from the lab and explore our active projects, please visit our Hosting page. A
 list of our hosted projects can be found on our Hosted Communities page. To get updates on the Open Source Lab, read our
