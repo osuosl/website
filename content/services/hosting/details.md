@@ -242,7 +242,8 @@ capacity and troubleshoot problems with your systems.
 ### Status Page
 
 We post planned maintenance and outages on our [status page](https://status.osuosl.org/), where you can subscribe to
-updates.
+updates. Our [hosting policy](/services/hosting/policy#maintenance-and-reboots) explains when we reboot servers for
+kernel security updates.
 
 ## Backups
 
