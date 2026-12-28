@@ -129,7 +129,6 @@
     - vm
 - name: CPython
   services:
-    - aarch64
     - powerpc
 - name: CRAN
   services:
