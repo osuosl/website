@@ -379,6 +379,9 @@
 - name: Harmony Agreements
   services:
     - mailing-list
+- name: HatchZip
+  services:
+    - aarch64
 - name: HELICS
   services:
     - ci-cd
