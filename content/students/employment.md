@@ -22,7 +22,7 @@ two or more years, allowing students to continue taking classes while gaining re
 ## Interested in joining the team?
 
 All positions are pool positions and are filled as they become available. To check if we are hiring, go to the
-[student jobs page](https://jobs.oregonstate.edu/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&query_position_type_id=5&query_organizational_tier_3_id=any&1970=&1971=&225=&2134=&2136=&2137=&commit=Search)
+[student jobs page](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site)
 and search for "open source lab" or one of the positions listed below.
 
 **Position(s)**
